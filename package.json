@@ -1,0 +1,48 @@
+{
+  "name": "vanos",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit && tsc -p tsconfig.server.json",
+    "verify": "vite-node scripts/verify-algorithms.ts && vite-node scripts/verify-live.ts && vite-node scripts/verify-livedata.ts && vite-node scripts/verify-server.ts && vite-node scripts/verify-vuln.ts",
+    "server": "vite-node server/index.ts",
+    "verify:server": "vite-node scripts/verify-server.ts",
+    "verify:vuln": "vite-node scripts/verify-vuln.ts",
+    "verify:live": "vite-node scripts/verify-live.ts",
+    "verify:livedata": "vite-node scripts/verify-livedata.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "@fontsource-variable/orbitron": "^5.3.0",
+    "@fontsource/electrolize": "^5.3.0",
+    "@xyflow/react": "^12.3.5",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "fast-xml-parser": "^5.12.0",
+    "framer-motion": "^11.11.17",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "recharts": "^2.13.3",
+    "tailwind-merge": "^3.7.0",
+    "three": "^0.160.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.160.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.6.2",
+    "postcss": "^8.5.32",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vite-node": "^2.1.9"
+  }
+}
